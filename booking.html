@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование - Кафе "Сказка"</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1><a href="index.html" style="text-decoration: none; color: inherit;">Кафе "Сказка"</a></h1>
+      <ul>
+        <li><a href="index.html">Вернуться в меню</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="animate-on-scroll zoom-in" style="max-width: 500px; margin: 100px auto; padding: 20px; background: #fff; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+
+      <h2 style="text-align: center; margin-bottom: 20px;">📝 Бронь столика</h2>
+      <p style="text-align: center; margin-bottom: 30px; color: #666;">Пожалуйста, выберите свободное время.</p>
+
+      <form id="booking-form">
+        <label for="name">Ваше Имя:</label>
+        <input type="text" id="name" name="name" placeholder="Имя" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" name="phone" placeholder="+7..." required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+
+        <div style="display: flex; gap: 10px;">
+          <div style="flex: 1;">
+            <label for="book-date">Дата:</label>
+            <input type="date" id="book-date" name="date" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+          </div>
+          <div style="flex: 1;">
+            <label for="book-time">Время:</label>
+            <input type="time" id="book-time" name="time" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+          </div>
+        </div>
+
+        <label for="guests">Количество гостей:</label>
+        <select id="guests" style="width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 5px;">
+            <option value="2">2 персоны</option>
+            <option value="4">3-4 персоны</option>
+            <option value="5">Компания (5+)</option>
+        </select>
+
+        <button type="submit" class="big-button" style="width: 100%; cursor: pointer;">Забронировать</button>
+      </form>
+
+      <hr style="margin: 30px 0; border: 0; border-top: 1px solid #eee;">
+
+      <div style="text-align: center;">
+        <p style="font-size: 12px; color: #999;">Панель администратора</p>
+        <button onclick="downloadBookingsTxt()" style="background: #333; color: white; padding: 8px 15px; border: none; border-radius: 5px; cursor: pointer; font-size: 12px;">
+          💾 Скачать все брони (.txt)
+        </button>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Кафе "Сказка".</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
